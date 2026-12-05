@@ -46,7 +46,9 @@
    "namespace": "android_app",
    "package_name": "com.tagongogames.garabatix",
    "sha256_cert_fingerprints": [
-    "27:E6:81:0B:8D:0E:C1:65:0E:FC:1C:AB:CC:0A:EB:3A:BA:5B:0E:F1:D1:B4:B7:A3:89:5B:E3:24:64:23:97:A4"
+    "27:E6:81:0B:8D:0E:C1:65:0E:FC:1C:AB:CC:0A:EB:3A:BA:5B:0E:F1:D1:B4:B7:A3:89:5B:E3:24:64:23:97:A4",
+    "16:13:60:CC:26:BB:31:67:13:6C:F2:E5:B4:E0:F1:D6:FA:74:FB:2C:18:66:60:D0:E1:DF:92:AA:E6:37:B4:7B",
+    "4E:F1:9B:B3:4F:02:F3:83:5C:14:63:99:58:00:89:86:F8:85:F4:73:EE:0D:E5:83:5E:BC:5A:11:3A:00:C9:2D"
    ]
   }
  },
