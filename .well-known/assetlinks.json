@@ -1,0 +1,69 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.tagongogames.torquark",
+   "sha256_cert_fingerprints": [
+    "E6:8C:08:29:D5:FA:2F:D7:A6:28:F6:5D:4C:EA:E2:D5:7C:74:ED:31:29:38:DA:73:78:BF:31:9E:93:00:A0:12",
+    "57:05:16:27:D4:38:2A:1F:E2:D5:A5:AC:14:05:0F:51:EF:64:EF:B7:A6:55:82:76:62:5A:BD:AE:7C:63:59:01"
+   ]
+  }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.tagongogames.splashkeel",
+   "sha256_cert_fingerprints": [
+    "DA:83:B5:AC:A4:55:9F:C8:B7:63:F8:F6:77:ED:C8:1D:A5:2D:D5:80:CD:0E:C4:F8:F1:E6:72:E9:9B:0C:AA:51",
+    "57:05:16:27:D4:38:2A:1F:E2:D5:A5:AC:14:05:0F:51:EF:64:EF:B7:A6:55:82:76:62:5A:BD:AE:7C:63:59:01",
+    "27:E6:81:0B:8D:0E:C1:65:0E:FC:1C:AB:CC:0A:EB:3A:BA:5B:0E:F1:D1:B4:B7:A3:89:5B:E3:24:64:23:97:A4"
+   ]
+  }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.tagongogames.letrifu",
+   "sha256_cert_fingerprints": [
+    "27:E6:81:0B:8D:0E:C1:65:0E:FC:1C:AB:CC:0A:EB:3A:BA:5B:0E:F1:D1:B4:B7:A3:89:5B:E3:24:64:23:97:A4"
+   ]
+  }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.tagongogames.garabatix",
+   "sha256_cert_fingerprints": [
+    "27:E6:81:0B:8D:0E:C1:65:0E:FC:1C:AB:CC:0A:EB:3A:BA:5B:0E:F1:D1:B4:B7:A3:89:5B:E3:24:64:23:97:A4",
+    "16:13:60:CC:26:BB:31:67:13:6C:F2:E5:B4:E0:F1:D6:FA:74:FB:2C:18:66:60:D0:E1:DF:92:AA:E6:37:B4:7B",
+    "4E:F1:9B:B3:4F:02:F3:83:5C:14:63:99:58:00:89:86:F8:85:F4:73:EE:0D:E5:83:5E:BC:5A:11:3A:00:C9:2D"
+   ]
+  }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.tagongogames.sabelio",
+   "sha256_cert_fingerprints": [
+    "27:E6:81:0B:8D:0E:C1:65:0E:FC:1C:AB:CC:0A:EB:3A:BA:5B:0E:F1:D1:B4:B7:A3:89:5B:E3:24:64:23:97:A4",
+    "57:05:16:27:D4:38:2A:1F:E2:D5:A5:AC:14:05:0F:51:EF:64:EF:B7:A6:55:82:76:62:5A:BD:AE:7C:63:59:01",
+    "37:6A:46:64:54:F0:20:42:6C:B8:0E:9A:CB:1E:2D:3B:80:DE:6C:62:D6:17:6C:36:41:FE:96:EF:66:38:32:36"
+   ]
+  }
+ }
+]
