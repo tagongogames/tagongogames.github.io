@@ -84,6 +84,28 @@ h1,h2,h3{font-family:var(--head);line-height:1.15;text-wrap:balance;margin:0}
 .btn.primario{background:var(--acc-bg);color:var(--on-acc);box-shadow:0 8px 22px var(--glow)}
 .btn svg{width:18px;height:18px;flex:none}
 .pausa{position:absolute;inset-inline-end:max(12px,env(safe-area-inset-right));top:12px;min-height:44px;opacity:.85}
+/* juego destacado (17/12): caja con colores propios en ambos temas; los textos van sobre azul sólido (contraste AA) */
+.destacado{padding-block:16px 24px}
+.caja-dest{display:grid;gap:20px;padding:20px 16px;border-radius:28px;background:linear-gradient(150deg,#17398f,#0d2260 70%);color:#fff;box-shadow:var(--shadow)}
+.caja-dest>*{min-width:0}
+.texto-dest{display:grid;gap:14px;justify-items:center;text-align:center;align-content:center}
+.etq-dest{margin:0;padding:6px 16px;border-radius:999px;background:#ffc836;color:#161e4a;font:700 1rem/1.3 var(--head)}
+.texto-dest h2{font-size:2.2rem}
+.logo-juego{width:min(400px,78vw)}
+.lema-dest{margin:0;font:500 clamp(1.15rem,4.4vw,1.45rem)/1.35 var(--head);max-width:30ch;text-wrap:balance}
+.cta-dest{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px}
+.cta-dest img{width:84px;height:84px;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.caja-dest .btn.primario{background:#ffc836;border-color:#ffc836;color:#161e4a;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+.caja-dest .video{width:min(420px,100%);margin:0 auto}
+.fotos.fotos-dest{grid-template-columns:1fr}
+.fotos-dest .mini{align-items:stretch}.fotos-dest .mini button{height:100%}
+.fotos-dest button{background:#0a1a4c;color:#fff;display:flex;flex-direction:column;justify-content:flex-start}
+.pie-foto{display:grid;place-items:center;flex:1;width:100%;padding:8px 6px;background:#0a1a4c;font:600 .95rem/1.2 var(--head);text-align:center}
+html.a11y-contraste .caja-dest,html.a11y-contraste .pie-foto{background:#000;outline:1px solid #fff}
+@media (min-width:1000px){.caja-dest{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);padding:28px 32px;gap:18px 32px;align-items:center}
+ .fotos-dest{grid-column:2;grid-row:1/span 2}.caja-dest .video{width:min(320px,100%);margin:0}
+ .texto-dest{justify-items:start;text-align:start}.cta-dest{justify-content:flex-start}
+ .fotos.fotos-dest .mini{grid-template-columns:repeat(4,1fr)}.fotos-dest .mini .pie-foto{font-size:.85rem;padding-inline:4px}}
 /* juegos */
 section{padding-block:40px}
 .cabeza{display:grid;gap:6px;margin-bottom:20px}
@@ -214,7 +236,7 @@ dialog.visor::backdrop{background:rgba(4,8,18,.9)}
   </div>
  </div>
 </div></header>
-<main id="contenido" tabindex="-1"><div class="wrap doc"><h1>TIDYBOLT — Conditions d’utilisation</h1><p><em>Date d’entrée en vigueur : 2026-12-09</em></p><h2>Accord</h2><p>Ces conditions s&#x27;appliquent au jeu TIDYBOLT de Tagongo Games et s&#x27;ajoutent aux conditions générales d&#x27;utilisation de Tagongo Games (<a href="/terms">https://tagongo.com/terms</a>). En cas de conflit, ces conditions s&#x27;appliquent à TIDYBOLT.</p><h2>Gratuit pour commencer et achats</h2><p>La première maison est gratuite. Le jeu complet, les maisons individuelles, Sans Publicité, le Pack de Démarrage, le Passe de Saison et Golden Bolts sont des achats facultatifs effectués et facturés par Google Play, et le prix est toujours affiché sur la page d&#x27;achat de Google Play avant que vous ne payiez. Si vous êtes un consommateur dans l&#x27;Union européenne, dans l&#x27;Espace économique européen ou au Royaume-Uni, vous perdez votre droit de rétractation dès que le contenu numérique que vous avez demandé à recevoir immédiatement est livré ; cela n&#x27;affecte pas vos droits si le contenu est défectueux. Les remboursements sont traités uniquement par Google Play selon ses règles. Les droits obligatoires des consommateurs de votre pays ne sont jamais limités.</p><h2>Monnaie virtuelle et objets</h2><p>Golden Bolts, skins, accessoires et autres objets sont une licence d&#x27;utilisation de contenu dans le jeu. Ils n&#x27;ont aucune valeur en argent réel et ne peuvent pas être échangés contre de l&#x27;argent ni transférés en dehors du jeu. Le Passe de Saison n&#x27;offre ses récompenses que pour la saison au cours de laquelle il est acheté.</p><h2>Classements en ligne et fair-play</h2><p>Les manches Éclair, les défis et l&#x27;objectif communautaire sont gratuits et ne donnent que des récompenses en jeu. Vous acceptez de ne pas tricher ou interférer avec le service. Les scores impossibles ou incohérents sont supprimés, et nous pouvons bloquer le juego en ligne pour un identifiant anonyme impliqué dans la triche, sans affecter le reste du jeu.</p><h2>Votre nom dans les classements</h2><p>Le nom que vous saisissez pour les classements doit respecter « Noms et contenus que vous créez » dans les Conditions générales : pas d’insultes, pas de vrais noms ni de coordonnées, pas d’usurpation d’identité et pas de publicité. Nous pouvons supprimer un nom qui enfreint ces règles et le remplacer par un nom automatique.</p><h2>Machine à pince</h2><p>La machine à pince se joue avec des Golden Bolts, qui peuvent être gagnés dans le jeu ou achetés, ou avec une partie gratuite offerte par le jeu (par exemple après une vidéo facultative). Chaque partie donne une récompense aléatoire : un accessoire, un avatar ou une couleur que vous n’avez pas encore, des Sparkles ou des Golden Bolts. La probabilité de chaque récompense est affichée en totalité dans le jeu avant que vous ne jouiez et, tant qu’il reste de nouveaux objets à gagner, une partie sur dix sans nouvel objet donne un nouvel objet. Les récompenses sont des objets ou de la monnaie du jeu sans valeur en argent réel. La machine à pince ne se joue jamais directement avec de l’argent réel.</p><h2>Modifications et contact</h2><p>Nous pouvons mettre à jour ces conditions lorsque le jeu ou la loi changent ; la version actuelle est toujours sur cette page. Contact : <a href="mailto:tagongo@gmail.com"><bdi>tagongo@gmail.com</bdi></a>.</p><p style="margin-top:28px"><a href="/fr/">Retour à l’accueil</a></p></div></main><footer><div class="wrap">
+<main id="contenido" tabindex="-1"><div class="wrap doc"><h1>TIDYBOLT — Conditions d’utilisation</h1><p><em>Date d’entrée en vigueur : 2026-12-17</em></p><h2>Accord</h2><p>Ces conditions s&#x27;appliquent au jeu TIDYBOLT de Tagongo Games et s&#x27;ajoutent aux conditions générales d&#x27;utilisation de Tagongo Games (<a href="/terms">https://tagongo.com/terms</a>). En cas de conflit, ces conditions s&#x27;appliquent à TIDYBOLT.</p><h2>Gratuit pour commencer et achats</h2><p>La première maison est gratuite. Le jeu complet, les maisons individuelles, Sans Publicité, le Pack de Démarrage, le Passe de Saison et Golden Bolts sont des achats facultatifs effectués et facturés par Google Play, et le prix est toujours affiché sur la page d&#x27;achat de Google Play avant que vous ne payiez. Si vous êtes un consommateur dans l&#x27;Union européenne, dans l&#x27;Espace économique européen ou au Royaume-Uni, vous perdez votre droit de rétractation dès que le contenu numérique que vous avez demandé à recevoir immédiatement est livré ; cela n&#x27;affecte pas vos droits si le contenu est défectueux. Les remboursements sont traités uniquement par Google Play selon ses règles. Les droits obligatoires des consommateurs de votre pays ne sont jamais limités.</p><h2>Monnaie virtuelle et objets</h2><p>Golden Bolts, skins, accessoires et autres objets sont une licence d&#x27;utilisation de contenu dans le jeu. Ils n&#x27;ont aucune valeur en argent réel et ne peuvent pas être échangés contre de l&#x27;argent ni transférés en dehors du jeu. Le Passe de Saison n&#x27;offre ses récompenses que pour la saison au cours de laquelle il est acheté.</p><h2>Classements en ligne et fair-play</h2><p>Les manches Éclair, les défis et l&#x27;objectif communautaire sont gratuits et ne donnent que des récompenses en jeu. Vous acceptez de ne pas tricher ou interférer avec le service. Les scores impossibles ou incohérents sont supprimés, et nous pouvons bloquer le juego en ligne pour un identifiant anonyme impliqué dans la triche, sans affecter le reste du jeu.</p><h2>Votre nom dans les classements</h2><p>Le nom que vous saisissez pour les classements doit respecter « Noms et contenus que vous créez » dans les Conditions générales : pas d’insultes, pas de vrais noms ni de coordonnées, pas d’usurpation d’identité et pas de publicité. Nous pouvons supprimer un nom qui enfreint ces règles et le remplacer par un nom automatique.</p><h2>Machine à pince</h2><p>La machine à pince se joue avec des Golden Bolts, qui peuvent être gagnés dans le jeu ou achetés, ou avec une partie gratuite offerte par le jeu (par exemple après une vidéo facultative). Chaque partie donne une récompense aléatoire : un accessoire, un avatar ou une couleur que vous n’avez pas encore, des Sparkles ou des Golden Bolts. La probabilité de chaque récompense est affichée en totalité dans le jeu avant que vous ne jouiez et, tant qu’il reste de nouveaux objets à gagner, une partie sur dix sans nouvel objet donne un nouvel objet. Les récompenses sont des objets ou de la monnaie du jeu sans valeur en argent réel. La machine à pince ne se joue jamais directement avec de l’argent réel.</p><h2>Modifications et contact</h2><p>Nous pouvons mettre à jour ces conditions lorsque le jeu ou la loi changent ; la version actuelle est toujours sur cette page. Contact : <a href="mailto:tagongo@gmail.com"><bdi>tagongo@gmail.com</bdi></a>.</p><p style="margin-top:28px"><a href="/fr/">Retour à l’accueil</a></p></div></main><footer><div class="wrap">
  <nav aria-label="Tagongo Games"><ul>
   <li><a href="https://play.google.com/store/apps/developer?id=Tagongo+Games" target="_blank" rel="noopener">Google Play</a></li>
   <li><a href="/magazine/" hreflang="en">Tagongo Magazine</a></li>
@@ -327,7 +349,10 @@ var cache={};
 function precargar(lista){(lista||[]).forEach(function(g){if(!g||cache[g.f])return;var im=new Image();im.decoding="async";im.src=g.f;cache[g.f]=im;
  if(im.decode)im.decode().catch(function(){})})}
 function lista(g){var im=cache[g.f];return !!im&&im.complete&&im.naturalWidth>0}
-function grupoDe(el){var art=el.closest("[data-juego]");try{return JSON.parse(art.dataset.capturas||"[]")}catch(e){return []}}
+/* 17/12: «id|n» en vez de la lista entera (63 KB de HTML en la portada hebrea); el texto alternativo sale de la plantilla del visor */
+function grupoDe(el){var art=el.closest("[data-juego]"),v=art.dataset.capturas||"[]";if(v.charAt(0)!=="["){var p=v.split("|"),n=+p[1],l=[];
+ for(var i=0;i<n;i++){var b="/juegos/"+p[0]+"/c"+i;l.push({t:b+"-m.webp",f:b+".webp",alt:dlg.dataset.alt.replace("{juego}",art.dataset.juego).replace("{i}",i+1).replace("{n}",n)})}return l}
+ try{return JSON.parse(v)}catch(e){return []}}
 function mostrar(i,dir){idx=(i+grupo.length)%grupo.length;var g=grupo[idx];
  if(dir&&!quieto()&&foto.animate&&foto.naturalWidth){var r=foto.getBoundingClientRect(),e=esc_.getBoundingClientRect(),s=foto.cloneNode();
   s.className="saliente";s.removeAttribute("id");s.style.cssText="left:"+(r.left-e.left)+"px;top:"+(r.top-e.top)+"px;width:"+r.width+"px;height:"+r.height+"px";
@@ -342,7 +367,7 @@ function mostrar(i,dir){idx=(i+grupo.length)%grupo.length;var g=grupo[idx];
  foto.alt=g.alt;cont.textContent=dlg.dataset.de.replace("{i}",idx+1).replace("{n}",grupo.length);
  if(dir&&!quieto()&&foto.animate)foto.animate([{opacity:0,transform:"translateX("+(-dir*(RTL?-1:1)*-1*Math.min(160,innerWidth*.35))+"px) scale(.96)"},{opacity:1,transform:"none"}],{duration:280,easing:"cubic-bezier(.2,.8,.2,1)"})
  precargar(grupo)}
-function abrir(btn){var art=btn.closest("[data-juego]");grupo=JSON.parse(art.dataset.capturas||"[]");precargar(grupo);
+function abrir(btn){var art=btn.closest("[data-juego]");grupo=grupoDe(btn);precargar(grupo);
  origen=btn;tit.textContent=art.dataset.juego;var i=+btn.dataset.i||0;dlg.showModal();mostrar(i,0);
  if(!quieto()&&foto.animate){var r=btn.getBoundingClientRect(),f=foto.getBoundingClientRect();if(f.width){foto.animate([{transform:"translate("+(r.left+r.width/2-(f.left+f.width/2))+"px,"+(r.top+r.height/2-(f.top+f.height/2))+"px) scale("+(r.width/f.width)+")",opacity:.4},{transform:"none",opacity:1}],{duration:280,easing:"cubic-bezier(.2,.8,.2,1)"})}}
  dlg.querySelector(".cerrar").focus()}
@@ -353,7 +378,7 @@ document.querySelectorAll(".fotos").forEach(function(fs){var una=function(){prec
  ["pointerenter","touchstart","focusin"].forEach(function(ev){fs.addEventListener(ev,una,{once:true,passive:true})})});
 if("IntersectionObserver" in window){var vio=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){
  var gr=grupoDe(en.target);(window.requestIdleCallback||setTimeout)(function(){precargar(gr)});vio.unobserve(en.target)}})},{rootMargin:"300px"});
- document.querySelectorAll(".fotos").forEach(function(fs){vio.observe(fs)})}
+ document.querySelectorAll(".fotos:not(.fotos-dest)").forEach(function(fs){vio.observe(fs)})}
 dlg.querySelector(".cerrar").addEventListener("click",cerrarV);
 dlg.querySelector(".ant").addEventListener("click",function(){mostrar(idx-1,-1)});
 dlg.querySelector(".sig").addEventListener("click",function(){mostrar(idx+1,1)});
