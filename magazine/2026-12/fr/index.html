@@ -359,4 +359,4 @@ function ajustar(){
   document.body.dataset.listo = '1';
 }
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(ajustar); else window.addEventListener('load', ajustar);
-</script></body></html>
+</script><script>/*nl-desc*/(function(){var h={};document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href$='.pdf']"),m=a&&/tagongo-magazine-(\d{4}-\d{2})(?:-([a-z]{2}))?\.pdf$/.exec(a.href);if(!m||h[m[0]])return;h[m[0]]=1;fetch("https://tagongo-news-default-rtdb.europe-west1.firebasedatabase.app/descargas/"+m[1]+"/"+(m[2]||"en")+".json",{method:"PUT",keepalive:true,body:'{".sv":{"increment":1}}'}).catch(function(){})},true)})()</script></body></html>
