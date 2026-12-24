@@ -65,5 +65,17 @@
     "37:6A:46:64:54:F0:20:42:6C:B8:0E:9A:CB:1E:2D:3B:80:DE:6C:62:D6:17:6C:36:41:FE:96:EF:66:38:32:36"
    ]
   }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.tagongogames.tuskhold",
+   "sha256_cert_fingerprints": [
+    "57:05:16:27:D4:38:2A:1F:E2:D5:A5:AC:14:05:0F:51:EF:64:EF:B7:A6:55:82:76:62:5A:BD:AE:7C:63:59:01"
+   ]
+  }
  }
 ]
